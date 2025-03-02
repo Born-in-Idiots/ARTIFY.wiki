@@ -2,3 +2,6 @@
 
 
 **Welcome to the ARTIFY wiki!**
+
+- 매주 일요일 주간회의
+- Sprint 단위로 영역별 관리
