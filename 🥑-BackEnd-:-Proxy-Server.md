@@ -5,6 +5,7 @@
 (1). API Input 
 ```python
 {
+'info': {
     'language': {
         'from': 'en',
         'to': 'ko'
@@ -18,6 +19,7 @@
     },
     'template': 'sample_template',
     'template_variable': 'sample_user_instruction'
+}
 }
 ```
 
